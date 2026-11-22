@@ -1,6 +1,6 @@
 /*
  * budget-management.cpp
- * Simple personal budget tracker.
+ * Simple personal budget tracker..
  * Last updated: 2026-07-18
  *
  * This program allows users to add income/expense transactions,
