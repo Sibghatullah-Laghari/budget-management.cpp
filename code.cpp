@@ -3,7 +3,7 @@
  * Simple personal budget tracker – calculates savings after expenses.
  * Last updated: 2026-07-18
  *
- * This program takes total monthly income and expense categories
+ * This program takes total monthly income and expense categories.
  * (groceries, entertainment, education) and computes total expenses
  * and net savings.
  *
